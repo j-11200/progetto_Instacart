@@ -1,0 +1,5 @@
+pandas
+numpy
+mlxtend>=0.23
+matplotlib
+jupyter
