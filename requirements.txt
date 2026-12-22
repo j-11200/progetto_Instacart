@@ -3,3 +3,4 @@ numpy
 mlxtend>=0.23
 matplotlib
 jupyter
+pytest
