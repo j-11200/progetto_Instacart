@@ -1,0 +1,6 @@
+min_support,pattern,stessi_itemset,max_diff_supporto,t_nostro_s
+0.02,45,True,0.0,0.91
+0.01,125,True,0.0,1.55
+0.005,361,True,0.0,2.08
+0.0025,1121,True,0.0,4.33
+0.001,4240,True,0.0,10.02
