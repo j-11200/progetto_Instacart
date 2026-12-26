@@ -92,7 +92,7 @@ def product_names(data_dir: str | Path) -> pd.Series:
     return p.set_index("product_id")["product_name"]
 
 # associo al product_id anche corsia e reparto
-# utilizzeremo in seguito
+# usato nei notebook 03 e 05
 def product_info(data_dir: str | Path) -> pd.DataFrame:
     d = Path(data_dir)
     info = pd.read_csv(d/"products.csv", usecols=["product_id", "product_name", "aisle_id", "department_id"])
